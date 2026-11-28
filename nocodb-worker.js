@@ -1,6 +1,6 @@
 // Cloudflare Worker: read-only NocoDB catalog proxy for BevoFilms.
 // Configure secrets/vars in Worker Settings, never in GitHub:
-//   NOCODB_TOKEN (secret)
+//   NOCODB_TOKEN =nc_pat_zthgolqRVgEXL0yRBYl8CaihHtZ7bUIpDwKeRuOW
 //   NOCODB_BASE_ID = 3f456672-b8a8-4b4a-a0a4-0c4ab1237f9a
 //   NOCODB_TABLE_ID = m2zly3kwhim6n8l
 export default {
